@@ -1,0 +1,1 @@
+[AJAX](http://hemin.cn/jq/jQuery.ajax.html)
