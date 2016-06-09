@@ -1,0 +1,1 @@
+[bootcdn](http://www.bootcdn.cn/jquery/)
